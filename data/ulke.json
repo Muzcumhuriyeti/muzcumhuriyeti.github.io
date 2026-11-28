@@ -32815,10 +32815,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "oguzzz.x16",
+      "no": 3025,
+      "since": "2026-11-28T20:28:04+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2525,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "aka_ahmet42",
+      "no": 3026,
+      "since": "2026-11-28T20:33:18+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2526,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-11-28T20:19:26.166Z"
+  "updatedAt": "2026-11-28T20:41:07.535Z"
 }
