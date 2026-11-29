@@ -33805,10 +33805,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "kasap_r4sim.290",
+      "no": 3129,
+      "since": "2026-11-29T20:44:02+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2629,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-11-29T20:45:08.842Z"
+  "updatedAt": "2026-11-29T21:06:54.235Z"
 }
