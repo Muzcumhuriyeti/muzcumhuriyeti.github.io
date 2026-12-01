@@ -27537,17 +27537,6 @@
       "roles": []
     },
     {
-      "u": "bilal.75429",
-      "no": 2567,
-      "since": "2026-11-26T19:45:06+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 2067,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "ayaz_kalkan_42",
       "no": 2568,
       "since": "2026-11-26T19:48:15+0000",
@@ -30204,17 +30193,6 @@
       "since": "2026-11-27T13:27:11+0000",
       "mahalle": "Tepe Mahallesi",
       "parsel": 2316,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
-      "u": "heybenh.sude",
-      "no": 2817,
-      "since": "2026-11-27T13:30:50+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 2317,
       "floors": 1,
       "bina": "Müstakil ev",
       "tags": 0,
@@ -35818,10 +35796,65 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "tatlicadinindunyasi",
+      "no": 3332,
+      "since": "2026-11-27T13:30:50+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2832,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "jalepeno.42",
+      "no": 3333,
+      "since": "2026-12-01T19:36:48+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2833,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "hasan42013",
+      "no": 3334,
+      "since": "2026-12-01T19:46:05+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2834,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "semanurkurgen",
+      "no": 3335,
+      "since": "2026-12-01T19:51:07+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2835,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "42_emo.42",
+      "no": 3336,
+      "since": "2026-12-01T19:51:52+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 2836,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-01T19:35:44.668Z"
+  "updatedAt": "2026-12-01T20:48:45.924Z"
 }
