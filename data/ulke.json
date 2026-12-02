@@ -18088,17 +18088,6 @@
       "roles": []
     },
     {
-      "u": "uzi_fans__1",
-      "no": 4796,
-      "since": "2026-11-26T10:39:02+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 4296,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "cr7ronaldomusti",
       "no": 4797,
       "since": "2026-11-26T10:39:26+0000",
@@ -37259,10 +37248,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "f.igurcu",
+      "no": 6554,
+      "since": "2026-11-26T10:39:02+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 6054,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-02T22:44:55.990Z"
+  "updatedAt": "2026-12-02T23:06:34.288Z"
 }
