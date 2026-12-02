@@ -37259,10 +37259,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "efeyi_zzz",
+      "no": 6555,
+      "since": "2026-11-26T04:55:00+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 6055,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-02T23:06:34.288Z"
+  "updatedAt": "2026-12-02T23:49:25.430Z"
 }
