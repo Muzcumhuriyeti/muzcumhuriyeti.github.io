@@ -323,17 +323,6 @@
       "roles": []
     },
     {
-      "u": "_dmitri_alexei_",
-      "no": 17,
-      "since": "2026-11-24T16:11:37+0000",
-      "mahalle": "Sahil Mahallesi",
-      "parsel": 17,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "salih_turan61",
       "no": 18,
       "since": "2026-11-24T16:23:24+0000",
@@ -37710,10 +37699,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "_404_erorr_",
+      "no": 6614,
+      "since": "2026-11-24T16:11:37+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 6114,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-03T21:34:00.874Z"
+  "updatedAt": "2026-12-03T21:55:33.980Z"
 }
