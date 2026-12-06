@@ -17010,17 +17010,6 @@
       "roles": []
     },
     {
-      "u": "velo.mtx7100",
-      "no": 6772,
-      "since": "2026-11-25T18:56:52+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 6272,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "aysesen918",
       "no": 6773,
       "since": "2026-11-25T18:56:57+0000",
@@ -39580,10 +39569,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "mtx7100furkan",
+      "no": 8861,
+      "since": "2026-11-25T18:56:52+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8361,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "42efenizim",
+      "no": 8862,
+      "since": "2026-12-06T21:26:54+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8362,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-06T21:27:39.072Z"
+  "updatedAt": "2026-12-06T21:49:01.092Z"
 }
