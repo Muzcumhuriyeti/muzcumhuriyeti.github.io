@@ -39569,10 +39569,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "emir_cesur16",
+      "no": 8859,
+      "since": "2026-12-06T20:49:20+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8359,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-06T20:43:51.786Z"
+  "updatedAt": "2026-12-06T21:05:24.431Z"
 }
