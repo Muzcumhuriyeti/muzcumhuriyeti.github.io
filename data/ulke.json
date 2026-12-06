@@ -21575,17 +21575,6 @@
       "roles": []
     },
     {
-      "u": "turkalpheon",
-      "no": 7190,
-      "since": "2026-11-26T04:52:52+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 6690,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "emirvarol56",
       "no": 7191,
       "since": "2026-11-26T04:52:53+0000",
@@ -39305,10 +39294,76 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "k1zagan_han",
+      "no": 8831,
+      "since": "2026-11-26T04:52:52+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8331,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "q.osmn_",
+      "no": 8832,
+      "since": "2026-12-06T15:26:03+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8332,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "fatmavci1978",
+      "no": 8833,
+      "since": "2026-12-06T15:35:30+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8333,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "ekinci_43",
+      "no": 8834,
+      "since": "2026-12-06T15:38:31+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8334,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "niluskokusko4560",
+      "no": 8835,
+      "since": "2026-12-06T15:43:06+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8335,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "mikail_ocal42",
+      "no": 8836,
+      "since": "2026-12-06T15:45:42+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8336,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-06T14:55:24.148Z"
+  "updatedAt": "2026-12-06T15:48:12.966Z"
 }
