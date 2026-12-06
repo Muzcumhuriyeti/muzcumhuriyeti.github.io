@@ -20629,17 +20629,6 @@
       "roles": []
     },
     {
-      "u": "samet_42canq",
-      "no": 7102,
-      "since": "2026-11-26T04:23:01+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 6602,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "untoken_mustafa07",
       "no": 7103,
       "since": "2026-11-26T04:23:18+0000",
@@ -39255,5 +39244,5 @@
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-06T13:29:54.531Z"
+  "updatedAt": "2026-12-06T13:51:06.509Z"
 }
