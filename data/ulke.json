@@ -6428,17 +6428,6 @@
       "roles": []
     },
     {
-      "u": "alperen_akgollu82",
-      "no": 5780,
-      "since": "2026-11-26T16:11:34+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 5280,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "ciz.melike.dii",
       "no": 5781,
       "since": "2026-11-26T16:11:46+0000",
@@ -6631,17 +6620,6 @@
       "since": "2026-11-26T16:18:36+0000",
       "mahalle": "Tepe Mahallesi",
       "parsel": 5299,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
-      "u": "ower.misss",
-      "no": 5800,
-      "since": "2026-11-26T16:18:38+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 5300,
       "floors": 1,
       "bina": "Müstakil ev",
       "tags": 0,
@@ -39481,10 +39459,120 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "yhorbi.editz",
+      "no": 8849,
+      "since": "2026-11-26T16:11:34+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8349,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "omer_bxbaq",
+      "no": 8850,
+      "since": "2026-11-26T16:18:38+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8350,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "9merayd",
+      "no": 8851,
+      "since": "2026-12-06T19:14:58+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8351,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "heso_1922",
+      "no": 8852,
+      "since": "2026-12-06T19:20:06+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8352,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "berat_sari_52",
+      "no": 8853,
+      "since": "2026-12-06T19:20:07+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8353,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "pomborocksss",
+      "no": 8854,
+      "since": "2026-12-06T19:31:50+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8354,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "muratyilmaz3504",
+      "no": 8855,
+      "since": "2026-12-06T19:36:35+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8355,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "sena_.uys",
+      "no": 8856,
+      "since": "2026-12-06T20:03:46+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8356,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "mehmet__prestij58",
+      "no": 8857,
+      "since": "2026-12-06T20:11:00+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8357,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "avsarsamedcan",
+      "no": 8858,
+      "since": "2026-12-06T20:33:20+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 8358,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-06T18:27:35.647Z"
+  "updatedAt": "2026-12-06T20:43:51.786Z"
 }
