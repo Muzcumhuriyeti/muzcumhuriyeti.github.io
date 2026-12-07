@@ -39778,10 +39778,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "cafers_sdkra",
+      "no": 11148,
+      "since": "2026-12-07T08:20:32+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10648,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "rizabaybars415",
+      "no": 11149,
+      "since": "2026-12-07T08:22:31+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10649,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-07T08:09:27.641Z"
+  "updatedAt": "2026-12-07T08:32:02.199Z"
 }
