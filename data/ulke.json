@@ -32663,17 +32663,6 @@
       "roles": []
     },
     {
-      "u": "cumhurbaskaniolcm",
-      "no": 10495,
-      "since": "2026-11-26T13:39:03+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 9995,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "msab.sna",
       "no": 10496,
       "since": "2026-11-26T13:39:07+0000",
@@ -40064,10 +40053,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "hyunjinin_keki",
+      "no": 11179,
+      "since": "2026-11-26T13:39:03+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10679,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "skyjet_mediaa",
+      "no": 11180,
+      "since": "2026-12-07T15:38:45+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10680,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-07T15:15:25.723Z"
+  "updatedAt": "2026-12-07T15:58:45.977Z"
 }
