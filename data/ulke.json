@@ -39877,10 +39877,87 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "ufo_424",
+      "no": 11158,
+      "since": "2026-12-07T10:09:33+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10658,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "miracberkgnc",
+      "no": 11159,
+      "since": "2026-12-07T10:10:57+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10659,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "1umutanlas",
+      "no": 11160,
+      "since": "2026-12-07T10:15:39+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10660,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "scooter.gunluklerim",
+      "no": 11161,
+      "since": "2026-12-07T10:18:22+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10661,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "efe_kaya_42",
+      "no": 11162,
+      "since": "2026-12-07T10:41:37+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10662,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "shadow._.pawn",
+      "no": 11163,
+      "since": "2026-12-07T10:42:16+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10663,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "emirazizpala",
+      "no": 11164,
+      "since": "2026-12-07T10:59:43+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10664,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-07T09:37:21.325Z"
+  "updatedAt": "2026-12-07T11:02:39.464Z"
 }
