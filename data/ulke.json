@@ -40262,10 +40262,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "_the.mustafa_0q",
+      "no": 11204,
+      "since": "2026-12-08T08:24:34+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10704,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "anneogul.vlog",
+      "no": 11205,
+      "since": "2026-12-08T08:32:51+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10705,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-08T07:53:24.509Z"
+  "updatedAt": "2026-12-08T08:37:10.700Z"
 }
