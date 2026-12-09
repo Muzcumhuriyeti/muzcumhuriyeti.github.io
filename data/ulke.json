@@ -40658,10 +40658,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "irgin_240_42",
+      "no": 11256,
+      "since": "2026-12-09T22:13:26+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10756,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-09T21:40:24.096Z"
+  "updatedAt": "2026-12-09T22:23:01.249Z"
 }
