@@ -19,7 +19,7 @@
     "capitalBy": "pandaadiyette",
     "nameBy": "pyrz_ergn"
   },
-  "followers": 236,
+  "followers": 235,
   "milestones": [
     {
       "at": 100,
@@ -12065,17 +12065,6 @@
       "since": "2026-11-28T20:28:04+0000",
       "mahalle": "Tepe Mahallesi",
       "parsel": 6045,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
-      "u": "aka_ahmet42",
-      "no": 6546,
-      "since": "2026-11-28T20:33:18+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 6046,
       "floors": 1,
       "bina": "Müstakil ev",
       "tags": 0,
@@ -30496,17 +30485,6 @@
       "roles": []
     },
     {
-      "u": "soner_emre124",
-      "no": 10316,
-      "since": "2026-11-26T12:57:40+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 9816,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "genckalselman16",
       "no": 10317,
       "since": "2026-11-26T12:57:43+0000",
@@ -40691,10 +40669,43 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "king_12368262",
+      "no": 11263,
+      "since": "2026-11-26T12:57:40+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10763,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "siradan_adam.p",
+      "no": 11264,
+      "since": "2026-11-28T20:33:18+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10764,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "hatice_krkmz1",
+      "no": 11265,
+      "since": "2026-12-10T12:46:28+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10765,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T11:22:16.678Z"
+  "updatedAt": "2026-12-10T12:51:04.775Z"
 }
