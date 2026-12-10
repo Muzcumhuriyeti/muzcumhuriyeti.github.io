@@ -40724,10 +40724,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "giray_tsn",
+      "no": 11268,
+      "since": "2026-12-10T13:42:51+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10768,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T13:34:40.609Z"
+  "updatedAt": "2026-12-10T13:56:30.432Z"
 }
