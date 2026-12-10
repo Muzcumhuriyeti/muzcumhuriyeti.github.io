@@ -19,7 +19,7 @@
     "capitalBy": "pandaadiyette",
     "nameBy": "pyrz_ergn"
   },
-  "followers": 234,
+  "followers": 235,
   "milestones": [
     {
       "at": 100,
@@ -40702,10 +40702,32 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "dagdileksahin",
+      "no": 11266,
+      "since": "2026-12-10T13:13:29+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10766,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "53.54681",
+      "no": 11267,
+      "since": "2026-12-10T13:19:42+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10767,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T13:12:49.897Z"
+  "updatedAt": "2026-12-10T13:34:40.609Z"
 }
