@@ -9134,17 +9134,6 @@
       "roles": []
     },
     {
-      "u": "mahoic42",
-      "no": 6275,
-      "since": "2026-11-27T05:49:15+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 5775,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "16.emre.67",
       "no": 6276,
       "since": "2026-11-27T06:02:00+0000",
@@ -40812,10 +40801,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "enes42163",
+      "no": 11278,
+      "since": "2026-11-27T05:49:15+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10778,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T18:15:23.422Z"
+  "updatedAt": "2026-12-10T18:36:28.115Z"
 }
