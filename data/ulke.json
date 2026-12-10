@@ -26778,17 +26778,6 @@
       "roles": []
     },
     {
-      "u": "eren_ka4man",
-      "no": 9970,
-      "since": "2026-11-26T10:17:44+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 9470,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "musabgunaydin",
       "no": 9971,
       "since": "2026-11-26T10:17:56+0000",
@@ -37283,17 +37272,6 @@
       "roles": []
     },
     {
-      "u": "ramo.mtb_16",
-      "no": 10944,
-      "since": "2026-11-26T15:51:16+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 10444,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "sksk1616_",
       "no": 10945,
       "since": "2026-11-26T15:51:21+0000",
@@ -40669,10 +40647,54 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "eren_ka4aman",
+      "no": 11259,
+      "since": "2026-11-26T10:17:44+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10759,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "ramo_uys16",
+      "no": 11260,
+      "since": "2026-11-26T15:51:16+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10760,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "eymen.yildiz7",
+      "no": 11261,
+      "since": "2026-12-10T09:00:56+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10761,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "abi_cikolatali_sut_varmi",
+      "no": 11262,
+      "since": "2026-12-10T10:12:23+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10762,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T07:09:04.886Z"
+  "updatedAt": "2026-12-10T11:22:16.678Z"
 }
