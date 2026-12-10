@@ -40539,17 +40539,6 @@
       "roles": []
     },
     {
-      "u": "rich_ve_ela",
-      "no": 11257,
-      "since": "2026-11-26T14:46:41+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 10757,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "burak96465",
       "no": 11258,
       "since": "2026-12-10T05:18:31+0000",
@@ -40856,10 +40845,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "rick_ve_ela",
+      "no": 11286,
+      "since": "2026-11-26T14:46:41+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10786,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T21:59:17.488Z"
+  "updatedAt": "2026-12-10T23:03:22.209Z"
 }
