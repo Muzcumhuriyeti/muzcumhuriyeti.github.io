@@ -19,7 +19,7 @@
     "capitalBy": "pandaadiyette",
     "nameBy": "pyrz_ergn"
   },
-  "followers": 235,
+  "followers": 234,
   "milestones": [
     {
       "at": 100,
@@ -6994,17 +6994,6 @@
       "since": "2026-11-26T19:02:19+0000",
       "mahalle": "Tepe Mahallesi",
       "parsel": 5571,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
-      "u": "akksyagmurr",
-      "no": 6072,
-      "since": "2026-11-26T19:04:16+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 5572,
       "floors": 1,
       "bina": "Müstakil ev",
       "tags": 0,
@@ -40812,10 +40801,54 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "yagmurhazelll",
+      "no": 11280,
+      "since": "2026-11-26T19:04:16+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10780,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "mertaydinkafa",
+      "no": 11281,
+      "since": "2026-12-10T20:39:50+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10781,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "ibrahim_glerr_53",
+      "no": 11282,
+      "since": "2026-12-10T20:43:15+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10782,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
+    },
+    {
+      "u": "np_norex",
+      "no": 11283,
+      "since": "2026-12-10T20:49:38+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10783,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-10T20:08:53.812Z"
+  "updatedAt": "2026-12-10T20:51:17.162Z"
 }
