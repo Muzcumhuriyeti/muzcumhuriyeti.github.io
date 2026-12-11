@@ -1137,17 +1137,6 @@
       "roles": []
     },
     {
-      "u": "berto_b42",
-      "no": 3238,
-      "since": "2026-12-01T07:07:51+0000",
-      "mahalle": "Tepe Mahallesi",
-      "parsel": 2738,
-      "floors": 1,
-      "bina": "Müstakil ev",
-      "tags": 0,
-      "roles": []
-    },
-    {
       "u": "talatkuyubasi3",
       "no": 3239,
       "since": "2026-12-01T07:42:05+0000",
@@ -40911,10 +40900,21 @@
       "bina": "Müstakil ev",
       "tags": 0,
       "roles": []
+    },
+    {
+      "u": "berat.nl42",
+      "no": 11292,
+      "since": "2026-12-01T07:07:51+0000",
+      "mahalle": "Tepe Mahallesi",
+      "parsel": 10792,
+      "floors": 1,
+      "bina": "Müstakil ev",
+      "tags": 0,
+      "roles": []
     }
   ],
   "sahilLeft": 0,
   "instagram": "https://www.instagram.com/seninulken/",
   "openPost": "https://www.instagram.com/reel/DgK39GAKuPw/",
-  "updatedAt": "2026-12-11T11:59:56.372Z"
+  "updatedAt": "2026-12-11T12:22:41.858Z"
 }
